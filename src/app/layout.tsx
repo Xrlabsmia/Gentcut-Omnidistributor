@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'OmniDistribute',
+  title: 'Gencut OmniDestribute',
   description: 'AI-powered content distribution platform',
 };
 
